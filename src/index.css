@@ -1,0 +1,55 @@
+
+@layer base {
+  @font-face {
+    font-family: 'MyFont';
+    src: url('./assets/Fonts/Myfonts.ttf') format('truetype');
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Mark-Simonson-Bold';
+    src: url('./assets/Fonts/mark-simonson-bold.ttf') format('truetype');
+    /* font-weight: bold; */
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: 'Mark-Simonson-Regular';
+    src: url('./assets/Fonts/mark-simonson-regular.ttf') format('truetype');
+    /* font-weight: normal; */
+    font-style: normal;
+}
+}
+
+@import "tailwindcss";
+
+@theme{
+    --font-mark-bold: 'Mark-Simonson-Bold';
+    --font-mark-regular: 'Mark-Simonson-Regular';
+    --font-myfont: 'MyFont';
+    --animate-morph: morph 1s linear infinite;
+  @keyframes morph {
+    0% {
+      border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+    }
+
+    50% {
+      border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%;
+    }
+    100% {
+      border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+    }
+  }
+}
+
+#threePlane{
+      clip-path: circle(var(--clip) at 50% 50%);
+    }
+  * {
+          box-sizing: border-box;
+
+        }
+
+  html{
+    overflow-x: hidden;
+  }
