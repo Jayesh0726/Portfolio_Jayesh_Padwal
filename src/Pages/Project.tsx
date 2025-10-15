@@ -208,7 +208,7 @@ function Project() {
           start: "top top", // Add end point
           end: "bottom bottom",
           scrub: 2, // Smooth scrubbing
-    // pin: true, // Re-enable pin if needed
+          // pin: true, // Re-enable pin if needed
           anticipatePin: 1,
           refreshPriority: -1,
           invalidateOnRefresh: true,
@@ -257,11 +257,61 @@ function Project() {
   }, []);
 
   return (
-    <div className="bg-black">
+    <div className="bg-[#010101] relative">
       <div className="mx-40 my-3 flex items-center justify-start gap-2 w-1/4">
         <div className="w-3 h-3 rounded-full bg-blue-500"></div>
         <div className="font-mark-regular text-lg pl-2 uppercase text-white font-medium">
           Projects
+        </div>
+      </div>
+      <div className="absolute top-0 left-0 w-full h-full z-20">
+        <div className="h-screen w-full flex items-center mt-[18vh] justify-between">
+          <div className="text"> text</div>
+          <div
+            style={{
+              clipPath:
+                "polygon(13.7% 100%, 100% 100%, 100% 29.29%, 100% 0%, 8.02% 0%, 4.01% 5.16%, 0% 10.33%, 0% 29.29%, 0% 70.71%, 8.02% 70.71%, 13.7% 77.43%, 13.7% 86.22%)",
+            }}
+            className="bg-amber-200 h-[80vh] w-[35vw] z-20"
+          >
+            ds
+          </div>
+        </div>
+        <div className="h-screen w-screen flex items-center mt-[28vh] justify-between">
+          <div
+            style={{
+              clipPath:
+                "polygon(91.96% 100%, 97.95% 96.56%, 100% 89.96%, 100% 29.29%, 92.03% 29.29%, 87.87% 18.23%, 87.9% 0.12%, 0.04% 0%, 0% 29.29%, 0.04% 100%, 29.29% 100%)",
+            }}
+            className="bg-amber-200 h-[80vh] w-[35vw] z-20"
+          >
+            ds
+          </div>
+          <div className="text text-amber-50">text</div>
+        </div>
+        <div className="h-screen w-full flex items-center mt-[28vh] justify-between">
+          <div className="text"> text</div>
+          <div
+            style={{
+              clipPath:
+                "polygon(13.7% 100%, 100% 100%, 100% 29.29%, 100% 0%, 8.02% 0%, 4.01% 5.16%, 0% 10.33%, 0% 29.29%, 0% 70.71%, 8.02% 70.71%, 13.7% 77.43%, 13.7% 86.22%)",
+            }}
+            className="bg-amber-200 h-[80vh] w-[35vw] z-20"
+          >
+            ds
+          </div>
+        </div>
+        <div className="h-screen w-screen flex items-center mt-[28vh] justify-between">
+          <div
+            style={{
+              clipPath:
+                "polygon(91.96% 100%, 97.95% 96.56%, 100% 89.96%, 100% 29.29%, 92.03% 29.29%, 87.87% 18.23%, 87.9% 0.12%, 0.04% 0%, 0% 29.29%, 0.04% 100%, 29.29% 100%)",
+            }}
+            className="bg-amber-200 h-[80vh] w-[35vw] z-20"
+          >
+            ds
+          </div>
+          <div className="text text-amber-50">text</div>
         </div>
       </div>
       <div
@@ -270,7 +320,10 @@ function Project() {
         className="projectsection relative w-screen h-[500vh] text-white"
       >
         <div className="sticky top-0 w-screen h-screen bg-gray-400">
-          <canvas ref={canvasRef} className="w-full h-full overflow-x-hidden"></canvas>
+          <canvas
+            ref={canvasRef}
+            className="w-full h-full overflow-x-hidden"
+          ></canvas>
         </div>
       </div>
     </div>

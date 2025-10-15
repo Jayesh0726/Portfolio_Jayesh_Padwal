@@ -34,7 +34,7 @@ export default function About() {
   
   return (
     <>
-    <div className="w-[100vw] h-[90vh] bg-gradient-to-b from-slate-950 via-slate-950 to-black relative text-white overflow-x-hidden">
+    <div className="w-[100vw] h-[90vh] bg-gradient-to-b from-slate-950 via-slate-950 to-[#010101] relative text-white overflow-x-hidden">
           <div className="mx-40 my-3 flex items-center justify-start gap-2 w-1/4">
             <div className="w-3 h-3 rounded-full bg-blue-500"></div>
             <div className="font-mark-regular text-lg pl-2 uppercase font-medium">

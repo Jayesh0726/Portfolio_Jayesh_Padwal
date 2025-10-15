@@ -7,11 +7,13 @@ import Lenis from 'lenis'
 import { ReactLenis } from 'lenis/react';
 import Project from './Pages/Project.jsx';
 import Navbar from './components/Layout/Navbar.js';
+import {SimpleMouseFollow, SpringMouseFollow } from './components/Mouse.js';
+import Contact from './Pages/Contact.js';
 
 // gsap.registerPlugin(ScrollTrigger);
 
 function App() {
-const lenisRef = useRef<HTMLDivElement>(null);
+const lenisRef = useRef<ReactLenis>(null);
 
   useEffect(() => {
     function update(time: number) {
@@ -32,7 +34,7 @@ const lenisRef = useRef<HTMLDivElement>(null);
   }, [])
 
   return (
-    <div className="bg-black">
+    <div className="bg-[#010101]">
       
       
       <div className="w-[100vw] relative">
@@ -46,6 +48,11 @@ const lenisRef = useRef<HTMLDivElement>(null);
            className="lighteffect overflow-x-hidden h-[30rem] w-[30rem] rounded-full bg-blue-500 absolute left-[95%] top-[23%] translate-x-[-50%] translate-y-[-50%] blur-[200px]"
           ></div> 
         <Project />
+        <Contact />
+
+        
+        
+        <SpringMouseFollow />
         </div>
       </div>
     </div>
